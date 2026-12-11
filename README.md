@@ -1,108 +1,116 @@
 <div align="center">
 
-# DAU | M.Sc. Data Science
-### Academic Resource Repository · 2026–2028
+# DAU · M.Sc. Data Science
+### Academic Resource Repository | 2026–2028
 
-**A student-maintained space for sharing and discovering academic resources.**
+**Find course resources. Share what helps. Make learning easier for everyone.**
 
-[![Programme](https://img.shields.io/badge/Programme-M.Sc.%20Data%20Science-2563eb?style=for-the-badge)](#)
-[![Batch](https://img.shields.io/badge/Batch-2026%E2%80%932028-0f766e?style=for-the-badge)](#)
-[![Community](https://img.shields.io/badge/Community-Student--maintained-7c3aed?style=for-the-badge)](#contributing)
+![Programme](https://img.shields.io/badge/Programme-M.Sc.%20Data%20Science-2457C5?style=flat-square)
+![Batch](https://img.shields.io/badge/Batch-2026--2028-147D64?style=flat-square)
+![Maintained by](https://img.shields.io/badge/Maintained%20by-Students-6B4EFF?style=flat-square)
 
-**LEARN · SHARE · CONTRIBUTE**
+[Browse courses](#-semester-1) · [How to contribute](./CONTRIBUTING.md) · [Report an issue](../../issues)
 
 </div>
 
 ---
 
-## 📖 About this repository
+## About
 
-Welcome! This repository is a student-maintained collection of academic resources for the **M.Sc. Data Science programme at Dhirubhai Ambani University (DAU)**.
+This is a **student-maintained academic resource repository** for the M.Sc. Data Science programme at Dhirubhai Ambani University (DAU).
 
-The goal is simple: make useful course material easier to discover, access and share across the student community.
+Its purpose is to make useful academic material easier to discover and share. Resources are arranged by semester and course so students can find relevant material without searching through scattered messages, drives or folders.
 
-### What you can find here
+### What belongs here?
 
-- **Lecture notes** — course notes and learning material
-- **Practice material** — tutorials, problem sets and exercises
-- **Assignments & labs** — coursework instructions and related resources
-- **Examination resources** — available question papers and solutions
-- **Course information** — course flyers, project briefs and reference documents
-- **Challenges & projects** — selected course activities and project resources
+- Lecture notes and presentations
+- Tutorials, practice questions and problem sets
+- Assignment and laboratory instructions
+- Examination papers, where sharing is permitted
+- Course outlines, project briefs and reference material
+- Student-created study aids and learning resources
 
-> **Please note:** This is an independent, student-maintained repository. It is not an official DAU publication. Always refer to your instructors and official course announcements for the latest syllabus, deadlines and evaluation instructions.
+> **Unofficial resource:** This repository is maintained independently by students. It is not an official DAU publication. Course instructors' announcements, the institute's academic systems and the latest syllabus always take priority.
 
----
+## 📚 Semester 1
 
-## 🗂️ Browse resources
+Choose a course to browse its resources.
 
-Resources are grouped by semester, then by course.
-
-### Semester 1
-
-| Course code | Course | Browse |
+| Course | Subject | Resources |
 |:--|:--|:--|
-| DS601 | Mathematics | [Open course folder](<./SEM - 1/DS601 - MATHEMATICS/>) |
-| DS602 | Statistics | [Open course folder](<./SEM - 1/DS602 - STATISTICS/>) |
-| DS603 | Data Structures & Algorithms | [Open course folder](<./SEM - 1/DS603 - DSA/>) |
-| DS604 | Database Management Systems | [Open course folder](<./SEM - 1/DS604 - DBMS/>) |
-| DS605 | Machine Learning | [Open course folder](<./SEM - 1/DS605 - ML/>) |
+| **DS601** | Mathematics | [Open folder](./SEM%20-%201/DS601%20-%20MATHEMATICS/) |
+| **DS602** | Statistics | [Open folder](./SEM%20-%201/DS602%20-%20STATISTICS/) |
+| **DS603** | Data Structures & Algorithms | [Open folder](./SEM%20-%201/DS603%20-%20DSA/) |
+| **DS604** | Database Management Systems | [Open folder](./SEM%20-%201/DS604%20-%20DBMS/) |
+| **DS605** | Machine Learning | [Open folder](./SEM%20-%201/DS605%20-%20ML/) |
 
-### Other semesters
+*The links above follow the current Semester 1 folder names. Add further semesters to this index when their folders and resources are ready.*
 
-- **Semester 2** — resources will be added as they become available.
-- **Semester 3** — resources will be added as they become available.
-- **Semester 4** — resources will be added as they become available.
+## 🧭 Find a resource
 
----
+1. Open the semester.
+2. Select the course using its course code.
+3. Open the relevant category (for example, `NOTES`, `ASSIGNMENTS`, `TUTORIALS` or `EXAM PAPERS`).
+4. Check the filename and any accompanying description.
+5. Verify that the material matches your current course offering before relying on it.
 
-## 🧭 How to use the repository
+## 🏷️ Resource quality and attribution
 
-1. Choose the semester.
-2. Open the relevant course folder using its course code.
-3. Browse the category you need, such as Notes, Assignments, Tutorials or Problem Sets.
-4. Read file names carefully and check whether a document is a question paper, solution or reference.
-5. Confirm current course requirements with the instructor.
+To help students understand what they are opening, contributors should identify the nature and source of material wherever possible:
 
----
+| Resource type | Suggested description |
+|:--|:--|
+| Instructor-provided | Shared by the course instructor or through an official course channel |
+| Student-created | Notes, summaries or explanations prepared by a student |
+| Practice material | Exercises, tutorials or questions for revision |
+| Solution / worked answer | A solution prepared by a student or provided by an instructor; identify which |
+| Reference | External reading, documentation or supplementary material |
+
+Do not describe a student-created solution as an official answer key. If the source or status of a file is unknown, say so rather than guessing.
 
 ## 🤝 Contributing
 
-This repository becomes more useful when students contribute. If you have material that may help others, you are welcome to share it.
+This repository improves when students share useful resources and keep them organized.
 
-**Before adding files:**
+Before contributing:
 
-- Place each file in the correct semester, course and category.
-- Use clear, descriptive file names (for example, `DS601_Tutorial_01.pdf`).
-- Avoid uploading duplicates or unrelated files.
-- Include the source or instructor details where appropriate.
-- Clearly identify student-created notes or solutions; do not label them as official.
-- Do not upload personal information, private communications or material you do not have permission to distribute.
+- Read [CONTRIBUTING.md](./CONTRIBUTING.md).
+- Add material to the correct semester, course and category.
+- Use descriptive, consistent filenames.
+- Check for duplicates before uploading.
+- Include source and attribution details where known.
+- Share only material you have permission to distribute.
+- Never upload personal data, private messages, credentials or confidential institute information.
 
-**Suggested contribution workflow**
+You can contribute through a pull request or report a missing, misplaced or incorrect resource through [GitHub Issues](../../issues).
 
-1. Fork the repository.
-2. Add or organize the resource in the appropriate folder.
-3. Open a Pull Request with a brief description of your contribution.
+## ⚖️ Copyright and academic integrity
 
-You can also report an issue through the repository's **Issues** tab.
+- Respect the rights of instructors, authors, publishers and other content owners.
+- Public visibility on GitHub does not mean a document is free to redistribute.
+- Do not upload copyrighted course material unless sharing is permitted.
+- Follow DAU's academic integrity rules and assignment instructions.
+- Use solutions for learning and revision; do not submit another person's work as your own.
+- If you are a rights holder or identify material that should not be shared, please open an issue so it can be reviewed.
 
----
+No blanket licence is granted to third-party documents in this repository. The rights in each resource remain with its respective owner unless explicitly stated otherwise.
 
-## ⚖️ Responsible use
+## 🛠️ Maintenance and corrections
 
-- Use shared resources for learning and academic reference.
-- Follow DAU's academic integrity policies.
-- Respect the intellectual property and copyrights of instructors, authors and publishers.
-- Verify the accuracy and relevance of shared material before relying on it.
-- If you own material in this repository and have a concern about its distribution, please raise an issue so it can be reviewed.
+Academic resources can become outdated, incomplete or incorrectly labelled. If you find a broken link, duplicate, wrong course placement or attribution issue, please report it through [Issues](../../issues).
+
+When reporting a problem, include:
+- Course code and folder path
+- Filename or resource link
+- What appears to be wrong
+- A correction or source, if available
 
 ---
 
 <div align="center">
 
-### Built for students. Improved by students.
+**A shared resource is useful. A well-organized shared resource is even better.**
 
-**M.Sc. Data Science · DAU · 2026–2028**
+*M.Sc. Data Science · DAU · 2026–2028*
 
 </div>
