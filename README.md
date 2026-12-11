@@ -7,9 +7,9 @@
 
 ![Programme](https://img.shields.io/badge/Programme-M.Sc.%20Data%20Science-2457C5?style=flat-square)
 ![Batch](https://img.shields.io/badge/Batch-2026--2028-147D64?style=flat-square)
-![Maintained by](https://img.shields.io/badge/Maintained%20by-Students-6B4EFF?style=flat-square)
+![Maintained by](https://img.shields.io/badge/Maintained%20by-Arham_Shah-6B4EFF?style=flat-square)
 
-[Browse courses](#-semester-1) · [How to contribute](./CONTRIBUTING.md) · [Report an issue](../../issues)
+[Browse courses](#-semester-1) · [Report an issue](../../issues)
 
 </div>
 
