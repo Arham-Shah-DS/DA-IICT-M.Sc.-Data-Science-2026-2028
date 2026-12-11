@@ -68,22 +68,6 @@ To help students understand what they are opening, contributors should identify 
 
 Do not describe a student-created solution as an official answer key. If the source or status of a file is unknown, say so rather than guessing.
 
-## 🤝 Contributing
-
-This repository improves when students share useful resources and keep them organized.
-
-Before contributing:
-
-- Read [CONTRIBUTING.md](./CONTRIBUTING.md).
-- Add material to the correct semester, course and category.
-- Use descriptive, consistent filenames.
-- Check for duplicates before uploading.
-- Include source and attribution details where known.
-- Share only material you have permission to distribute.
-- Never upload personal data, private messages, credentials or confidential institute information.
-
-You can contribute through a pull request or report a missing, misplaced or incorrect resource through [GitHub Issues](../../issues).
-
 ## ⚖️ Copyright and academic integrity
 
 - Respect the rights of instructors, authors, publishers and other content owners.
